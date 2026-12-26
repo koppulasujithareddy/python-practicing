@@ -41,7 +41,7 @@ This repository contains my Python practice programs while learning Python step-
 - Sort Method
 - Reverse Method
 - String Joining Program
-- Uppercase Conversion
+- Uppercase Conversion 
 - Lowercase Conversion
  
 ## 🌱 About Me
