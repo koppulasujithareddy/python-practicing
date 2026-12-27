@@ -32,7 +32,7 @@ This repository contains my Python practice programs while learning Python step-
 - List Basics
 - Append Method
 - Length Function
-- User Input Programs
+- User Input Programs 
 - Sum Function
 - Maximum Number Program
 - Minimum Number Program
